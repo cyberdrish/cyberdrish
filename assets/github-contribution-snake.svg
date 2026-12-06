@@ -1,82 +1,81 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="924" height="224" viewBox="0 0 924 224" role="img" aria-labelledby="title desc">
 <title id="title">cyberdrish contribution snake</title>
-<desc id="desc">Public GitHub contribution intensity from 2025-11-30 to 2026-12-05. A violet snake traverses the calendar. Colors represent GitHub contribution levels, not individual contribution counts.</desc>
+<desc id="desc">Public GitHub contribution intensity from 2025-12-07 to 2026-12-06. A violet snake traverses the calendar. Colors represent GitHub contribution levels, not individual contribution counts.</desc>
 <style>.snake{animation:travel 32s linear infinite}.day{animation-duration:32s;animation-timing-function:linear;animation-iteration-count:infinite}
 @keyframes travel{from{stroke-dashoffset:5}to{stroke-dashoffset:-375}}
 @media(prefers-reduced-motion:reduce){.snake{display:none}.day{animation:none!important}}
+@keyframes d46{0%,13.401%{opacity:1}13.421%,98%{opacity:0}100%{opacity:1}}
+@keyframes d48{0%,13.927%{opacity:1}13.947%,98%{opacity:0}100%{opacity:1}}
+@keyframes d49{0%,15.769%{opacity:1}15.789%,98%{opacity:0}100%{opacity:1}}
+@keyframes d50{0%,15.506%{opacity:1}15.526%,98%{opacity:0}100%{opacity:1}}
+@keyframes d51{0%,15.243%{opacity:1}15.263%,98%{opacity:0}100%{opacity:1}}
 @keyframes d53{0%,14.717%{opacity:1}14.737%,98%{opacity:0}100%{opacity:1}}
-@keyframes d55{0%,14.191%{opacity:1}14.211%,98%{opacity:0}100%{opacity:1}}
-@keyframes d56{0%,16.033%{opacity:1}16.053%,98%{opacity:0}100%{opacity:1}}
-@keyframes d57{0%,16.296%{opacity:1}16.316%,98%{opacity:0}100%{opacity:1}}
-@keyframes d58{0%,16.559%{opacity:1}16.579%,98%{opacity:0}100%{opacity:1}}
-@keyframes d60{0%,17.085%{opacity:1}17.105%,98%{opacity:0}100%{opacity:1}}
+@keyframes d63{0%,19.454%{opacity:1}19.474%,98%{opacity:0}100%{opacity:1}}
+@keyframes d64{0%,19.191%{opacity:1}19.211%,98%{opacity:0}100%{opacity:1}}
+@keyframes d65{0%,18.927%{opacity:1}18.947%,98%{opacity:0}100%{opacity:1}}
+@keyframes d66{0%,18.664%{opacity:1}18.684%,98%{opacity:0}100%{opacity:1}}
+@keyframes d67{0%,18.401%{opacity:1}18.421%,98%{opacity:0}100%{opacity:1}}
+@keyframes d68{0%,18.138%{opacity:1}18.158%,98%{opacity:0}100%{opacity:1}}
+@keyframes d69{0%,17.875%{opacity:1}17.895%,98%{opacity:0}100%{opacity:1}}
 @keyframes d70{0%,19.717%{opacity:1}19.737%,98%{opacity:0}100%{opacity:1}}
 @keyframes d71{0%,19.980%{opacity:1}20.000%,98%{opacity:0}100%{opacity:1}}
 @keyframes d72{0%,20.243%{opacity:1}20.263%,98%{opacity:0}100%{opacity:1}}
 @keyframes d73{0%,20.506%{opacity:1}20.526%,98%{opacity:0}100%{opacity:1}}
-@keyframes d74{0%,20.769%{opacity:1}20.789%,98%{opacity:0}100%{opacity:1}}
 @keyframes d75{0%,21.033%{opacity:1}21.053%,98%{opacity:0}100%{opacity:1}}
 @keyframes d76{0%,21.296%{opacity:1}21.316%,98%{opacity:0}100%{opacity:1}}
 @keyframes d77{0%,23.138%{opacity:1}23.158%,98%{opacity:0}100%{opacity:1}}
 @keyframes d78{0%,22.875%{opacity:1}22.895%,98%{opacity:0}100%{opacity:1}}
 @keyframes d79{0%,22.612%{opacity:1}22.632%,98%{opacity:0}100%{opacity:1}}
 @keyframes d80{0%,22.348%{opacity:1}22.368%,98%{opacity:0}100%{opacity:1}}
-@keyframes d82{0%,21.822%{opacity:1}21.842%,98%{opacity:0}100%{opacity:1}}
+@keyframes d81{0%,22.085%{opacity:1}22.105%,98%{opacity:0}100%{opacity:1}}
 @keyframes d83{0%,21.559%{opacity:1}21.579%,98%{opacity:0}100%{opacity:1}}
 @keyframes d84{0%,23.401%{opacity:1}23.421%,98%{opacity:0}100%{opacity:1}}
 @keyframes d85{0%,23.664%{opacity:1}23.684%,98%{opacity:0}100%{opacity:1}}
-@keyframes d86{0%,23.927%{opacity:1}23.947%,98%{opacity:0}100%{opacity:1}}
-@keyframes d87{0%,24.191%{opacity:1}24.211%,98%{opacity:0}100%{opacity:1}}
-@keyframes d88{0%,24.454%{opacity:1}24.474%,98%{opacity:0}100%{opacity:1}}
+@keyframes d89{0%,24.717%{opacity:1}24.737%,98%{opacity:0}100%{opacity:1}}
 @keyframes d90{0%,24.980%{opacity:1}25.000%,98%{opacity:0}100%{opacity:1}}
 @keyframes d91{0%,26.822%{opacity:1}26.842%,98%{opacity:0}100%{opacity:1}}
 @keyframes d92{0%,26.559%{opacity:1}26.579%,98%{opacity:0}100%{opacity:1}}
+@keyframes d94{0%,26.033%{opacity:1}26.053%,98%{opacity:0}100%{opacity:1}}
 @keyframes d96{0%,25.506%{opacity:1}25.526%,98%{opacity:0}100%{opacity:1}}
 @keyframes d97{0%,25.243%{opacity:1}25.263%,98%{opacity:0}100%{opacity:1}}
 @keyframes d98{0%,27.085%{opacity:1}27.105%,98%{opacity:0}100%{opacity:1}}
 @keyframes d99{0%,27.348%{opacity:1}27.368%,98%{opacity:0}100%{opacity:1}}
-@keyframes d101{0%,27.875%{opacity:1}27.895%,98%{opacity:0}100%{opacity:1}}
+@keyframes d100{0%,27.612%{opacity:1}27.632%,98%{opacity:0}100%{opacity:1}}
 @keyframes d103{0%,28.401%{opacity:1}28.421%,98%{opacity:0}100%{opacity:1}}
-@keyframes d104{0%,28.664%{opacity:1}28.684%,98%{opacity:0}100%{opacity:1}}
 @keyframes d105{0%,30.506%{opacity:1}30.526%,98%{opacity:0}100%{opacity:1}}
 @keyframes d106{0%,30.243%{opacity:1}30.263%,98%{opacity:0}100%{opacity:1}}
 @keyframes d107{0%,29.980%{opacity:1}30.000%,98%{opacity:0}100%{opacity:1}}
+@keyframes d108{0%,29.717%{opacity:1}29.737%,98%{opacity:0}100%{opacity:1}}
 @keyframes d110{0%,29.191%{opacity:1}29.211%,98%{opacity:0}100%{opacity:1}}
-@keyframes d112{0%,30.769%{opacity:1}30.789%,98%{opacity:0}100%{opacity:1}}
-@keyframes d113{0%,31.033%{opacity:1}31.053%,98%{opacity:0}100%{opacity:1}}
-@keyframes d114{0%,31.296%{opacity:1}31.316%,98%{opacity:0}100%{opacity:1}}
-@keyframes d115{0%,31.559%{opacity:1}31.579%,98%{opacity:0}100%{opacity:1}}
-@keyframes d117{0%,32.085%{opacity:1}32.105%,98%{opacity:0}100%{opacity:1}}
-@keyframes d134{0%,37.612%{opacity:1}37.632%,98%{opacity:0}100%{opacity:1}}
-@keyframes d137{0%,36.822%{opacity:1}36.842%,98%{opacity:0}100%{opacity:1}}
-@keyframes d142{0%,38.664%{opacity:1}38.684%,98%{opacity:0}100%{opacity:1}}
-@keyframes d186{0%,50.243%{opacity:1}50.263%,98%{opacity:0}100%{opacity:1}}
+@keyframes d127{0%,34.717%{opacity:1}34.737%,98%{opacity:0}100%{opacity:1}}
+@keyframes d130{0%,35.506%{opacity:1}35.526%,98%{opacity:0}100%{opacity:1}}
+@keyframes d135{0%,37.348%{opacity:1}37.368%,98%{opacity:0}100%{opacity:1}}
+@keyframes d179{0%,47.875%{opacity:1}47.895%,98%{opacity:0}100%{opacity:1}}
+@keyframes d240{0%,64.454%{opacity:1}64.474%,98%{opacity:0}100%{opacity:1}}
+@keyframes d242{0%,64.980%{opacity:1}65.000%,98%{opacity:0}100%{opacity:1}}
+@keyframes d244{0%,65.506%{opacity:1}65.526%,98%{opacity:0}100%{opacity:1}}
+@keyframes d245{0%,67.348%{opacity:1}67.368%,98%{opacity:0}100%{opacity:1}}
+@keyframes d246{0%,67.085%{opacity:1}67.105%,98%{opacity:0}100%{opacity:1}}
 @keyframes d247{0%,66.822%{opacity:1}66.842%,98%{opacity:0}100%{opacity:1}}
 @keyframes d249{0%,66.296%{opacity:1}66.316%,98%{opacity:0}100%{opacity:1}}
 @keyframes d251{0%,65.769%{opacity:1}65.789%,98%{opacity:0}100%{opacity:1}}
 @keyframes d252{0%,67.612%{opacity:1}67.632%,98%{opacity:0}100%{opacity:1}}
 @keyframes d253{0%,67.875%{opacity:1}67.895%,98%{opacity:0}100%{opacity:1}}
 @keyframes d254{0%,68.138%{opacity:1}68.158%,98%{opacity:0}100%{opacity:1}}
-@keyframes d256{0%,68.664%{opacity:1}68.684%,98%{opacity:0}100%{opacity:1}}
+@keyframes d255{0%,68.401%{opacity:1}68.421%,98%{opacity:0}100%{opacity:1}}
+@keyframes d257{0%,68.927%{opacity:1}68.947%,98%{opacity:0}100%{opacity:1}}
 @keyframes d258{0%,69.191%{opacity:1}69.211%,98%{opacity:0}100%{opacity:1}}
-@keyframes d259{0%,71.033%{opacity:1}71.053%,98%{opacity:0}100%{opacity:1}}
-@keyframes d260{0%,70.769%{opacity:1}70.789%,98%{opacity:0}100%{opacity:1}}
-@keyframes d261{0%,70.506%{opacity:1}70.526%,98%{opacity:0}100%{opacity:1}}
-@keyframes d262{0%,70.243%{opacity:1}70.263%,98%{opacity:0}100%{opacity:1}}
-@keyframes d264{0%,69.717%{opacity:1}69.737%,98%{opacity:0}100%{opacity:1}}
-@keyframes d265{0%,69.454%{opacity:1}69.474%,98%{opacity:0}100%{opacity:1}}
-@keyframes d278{0%,73.401%{opacity:1}73.421%,98%{opacity:0}100%{opacity:1}}
-@keyframes d279{0%,73.138%{opacity:1}73.158%,98%{opacity:0}100%{opacity:1}}
-@keyframes d281{0%,75.243%{opacity:1}75.263%,98%{opacity:0}100%{opacity:1}}
-@keyframes d306{0%,80.769%{opacity:1}80.789%,98%{opacity:0}100%{opacity:1}}
+@keyframes d271{0%,72.612%{opacity:1}72.632%,98%{opacity:0}100%{opacity:1}}
+@keyframes d272{0%,72.875%{opacity:1}72.895%,98%{opacity:0}100%{opacity:1}}
+@keyframes d274{0%,74.454%{opacity:1}74.474%,98%{opacity:0}100%{opacity:1}}
+@keyframes d299{0%,79.980%{opacity:1}80.000%,98%{opacity:0}100%{opacity:1}}
 </style>
 <rect x="0.5" y="0.5" width="923" height="223" rx="12" fill="#0D1117" stroke="#312E81"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="28" y="30" fill="#C4B5FD" font-size="15" font-weight="600">Contribution Calendar</text>
-<text x="896" y="30" text-anchor="end" fill="#8B949E" font-size="10">2025-11-30 — 2026-12-05</text>
-<text x="48" y="55" fill="#8B949E" font-size="10">Nov</text>
-<rect x="48" y="66" width="11" height="11" rx="2" fill="#161B22"/>
+<text x="896" y="30" text-anchor="end" fill="#8B949E" font-size="10">2025-12-07 — 2026-12-06</text>
 <text x="48" y="55" fill="#8B949E" font-size="10">Dec</text>
+<rect x="48" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="48" y="82" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="48" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="48" y="114" width="11" height="11" rx="2" fill="#161B22"/>
@@ -101,6 +100,7 @@
 <rect x="96" y="82" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="96" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="96" y="114" width="11" height="11" rx="2" fill="#161B22"/>
+<text x="96" y="55" fill="#8B949E" font-size="10">Jan</text>
 <rect x="96" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="96" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="96" y="162" width="11" height="11" rx="2" fill="#161B22"/>
@@ -108,7 +108,6 @@
 <rect x="112" y="82" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="112" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="112" y="114" width="11" height="11" rx="2" fill="#161B22"/>
-<text x="112" y="55" fill="#8B949E" font-size="10">Jan</text>
 <rect x="112" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="112" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="112" y="162" width="11" height="11" rx="2" fill="#161B22"/>
@@ -124,153 +123,154 @@
 <rect x="144" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="144" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="144" y="130" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d46" x="144" y="130" width="11" height="11" rx="2" fill="#312E81"><title>2026-01-22: contribution level 1 of 4</title></rect>
 <rect x="144" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="144" y="162" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d48" x="144" y="162" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-01-24: contribution level 2 of 4</title></rect>
 <rect x="160" y="66" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d49" x="160" y="66" width="11" height="11" rx="2" fill="#312E81"><title>2026-01-25: contribution level 1 of 4</title></rect>
 <rect x="160" y="82" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d50" x="160" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-01-26: contribution level 1 of 4</title></rect>
 <rect x="160" y="98" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d51" x="160" y="98" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-01-27: contribution level 2 of 4</title></rect>
 <rect x="160" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="160" y="130" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d53" x="160" y="130" width="11" height="11" rx="2" fill="#312E81"><title>2026-01-22: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d53" x="160" y="130" width="11" height="11" rx="2" fill="#312E81"><title>2026-01-29: contribution level 1 of 4</title></rect>
 <rect x="160" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="160" y="162" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d55" x="160" y="162" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-01-24: contribution level 2 of 4</title></rect>
+<text x="176" y="55" fill="#8B949E" font-size="10">Feb</text>
 <rect x="176" y="66" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d56" x="176" y="66" width="11" height="11" rx="2" fill="#312E81"><title>2026-01-25: contribution level 1 of 4</title></rect>
 <rect x="176" y="82" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d57" x="176" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-01-26: contribution level 1 of 4</title></rect>
 <rect x="176" y="98" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d58" x="176" y="98" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-01-27: contribution level 2 of 4</title></rect>
 <rect x="176" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="176" y="130" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d60" x="176" y="130" width="11" height="11" rx="2" fill="#312E81"><title>2026-01-29: contribution level 1 of 4</title></rect>
 <rect x="176" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="176" y="162" width="11" height="11" rx="2" fill="#161B22"/>
-<text x="192" y="55" fill="#8B949E" font-size="10">Feb</text>
 <rect x="192" y="66" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d63" x="192" y="66" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-02-08: contribution level 2 of 4</title></rect>
 <rect x="192" y="82" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d64" x="192" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-09: contribution level 1 of 4</title></rect>
 <rect x="192" y="98" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d65" x="192" y="98" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-10: contribution level 1 of 4</title></rect>
 <rect x="192" y="114" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d66" x="192" y="114" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-11: contribution level 1 of 4</title></rect>
 <rect x="192" y="130" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d67" x="192" y="130" width="11" height="11" rx="2" fill="#8B5CF6"><title>2026-02-12: contribution level 3 of 4</title></rect>
 <rect x="192" y="146" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d68" x="192" y="146" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-02-13: contribution level 2 of 4</title></rect>
 <rect x="192" y="162" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d69" x="192" y="162" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-14: contribution level 1 of 4</title></rect>
 <rect x="208" y="66" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d70" x="208" y="66" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-02-08: contribution level 2 of 4</title></rect>
+<rect class="day" style="animation-name:d70" x="208" y="66" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-02-15: contribution level 2 of 4</title></rect>
 <rect x="208" y="82" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d71" x="208" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-09: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d71" x="208" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-16: contribution level 1 of 4</title></rect>
 <rect x="208" y="98" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d72" x="208" y="98" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-10: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d72" x="208" y="98" width="11" height="11" rx="2" fill="#8B5CF6"><title>2026-02-17: contribution level 3 of 4</title></rect>
 <rect x="208" y="114" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d73" x="208" y="114" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-11: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d73" x="208" y="114" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-02-18: contribution level 2 of 4</title></rect>
 <rect x="208" y="130" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d74" x="208" y="130" width="11" height="11" rx="2" fill="#8B5CF6"><title>2026-02-12: contribution level 3 of 4</title></rect>
 <rect x="208" y="146" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d75" x="208" y="146" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-02-13: contribution level 2 of 4</title></rect>
+<rect class="day" style="animation-name:d75" x="208" y="146" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-20: contribution level 1 of 4</title></rect>
 <rect x="208" y="162" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d76" x="208" y="162" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-14: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d76" x="208" y="162" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-21: contribution level 1 of 4</title></rect>
 <rect x="224" y="66" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d77" x="224" y="66" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-02-15: contribution level 2 of 4</title></rect>
+<rect class="day" style="animation-name:d77" x="224" y="66" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-02-22: contribution level 2 of 4</title></rect>
 <rect x="224" y="82" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d78" x="224" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-16: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d78" x="224" y="82" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-02-23: contribution level 2 of 4</title></rect>
 <rect x="224" y="98" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d79" x="224" y="98" width="11" height="11" rx="2" fill="#8B5CF6"><title>2026-02-17: contribution level 3 of 4</title></rect>
+<rect class="day" style="animation-name:d79" x="224" y="98" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-24: contribution level 1 of 4</title></rect>
 <rect x="224" y="114" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d80" x="224" y="114" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-02-18: contribution level 2 of 4</title></rect>
+<rect class="day" style="animation-name:d80" x="224" y="114" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-25: contribution level 1 of 4</title></rect>
 <rect x="224" y="130" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d81" x="224" y="130" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-26: contribution level 1 of 4</title></rect>
 <rect x="224" y="146" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d82" x="224" y="146" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-20: contribution level 1 of 4</title></rect>
 <rect x="224" y="162" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d83" x="224" y="162" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-21: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d83" x="224" y="162" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-28: contribution level 1 of 4</title></rect>
+<text x="240" y="55" fill="#8B949E" font-size="10">Mar</text>
 <rect x="240" y="66" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d84" x="240" y="66" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-02-22: contribution level 2 of 4</title></rect>
+<rect class="day" style="animation-name:d84" x="240" y="66" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-01: contribution level 1 of 4</title></rect>
 <rect x="240" y="82" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d85" x="240" y="82" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-02-23: contribution level 2 of 4</title></rect>
+<rect class="day" style="animation-name:d85" x="240" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-02: contribution level 1 of 4</title></rect>
 <rect x="240" y="98" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d86" x="240" y="98" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-24: contribution level 1 of 4</title></rect>
 <rect x="240" y="114" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d87" x="240" y="114" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-25: contribution level 1 of 4</title></rect>
 <rect x="240" y="130" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d88" x="240" y="130" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-26: contribution level 1 of 4</title></rect>
 <rect x="240" y="146" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d89" x="240" y="146" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-06: contribution level 1 of 4</title></rect>
 <rect x="240" y="162" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d90" x="240" y="162" width="11" height="11" rx="2" fill="#312E81"><title>2026-02-28: contribution level 1 of 4</title></rect>
-<text x="256" y="55" fill="#8B949E" font-size="10">Mar</text>
+<rect class="day" style="animation-name:d90" x="240" y="162" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-07: contribution level 1 of 4</title></rect>
 <rect x="256" y="66" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d91" x="256" y="66" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-01: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d91" x="256" y="66" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-03-08: contribution level 2 of 4</title></rect>
 <rect x="256" y="82" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d92" x="256" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-02: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d92" x="256" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-09: contribution level 1 of 4</title></rect>
 <rect x="256" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="256" y="114" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d94" x="256" y="114" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-11: contribution level 1 of 4</title></rect>
 <rect x="256" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="256" y="146" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d96" x="256" y="146" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-06: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d96" x="256" y="146" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-03-13: contribution level 2 of 4</title></rect>
 <rect x="256" y="162" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d97" x="256" y="162" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-07: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d97" x="256" y="162" width="11" height="11" rx="2" fill="#C4B5FD"><title>2026-03-14: contribution level 4 of 4</title></rect>
 <rect x="272" y="66" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d98" x="272" y="66" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-03-08: contribution level 2 of 4</title></rect>
+<rect class="day" style="animation-name:d98" x="272" y="66" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-03-15: contribution level 2 of 4</title></rect>
 <rect x="272" y="82" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d99" x="272" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-09: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d99" x="272" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-16: contribution level 1 of 4</title></rect>
 <rect x="272" y="98" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d100" x="272" y="98" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-17: contribution level 1 of 4</title></rect>
 <rect x="272" y="114" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d101" x="272" y="114" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-11: contribution level 1 of 4</title></rect>
 <rect x="272" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="272" y="146" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d103" x="272" y="146" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-03-13: contribution level 2 of 4</title></rect>
+<rect class="day" style="animation-name:d103" x="272" y="146" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-20: contribution level 1 of 4</title></rect>
 <rect x="272" y="162" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d104" x="272" y="162" width="11" height="11" rx="2" fill="#C4B5FD"><title>2026-03-14: contribution level 4 of 4</title></rect>
 <rect x="288" y="66" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d105" x="288" y="66" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-03-15: contribution level 2 of 4</title></rect>
+<rect class="day" style="animation-name:d105" x="288" y="66" width="11" height="11" rx="2" fill="#8B5CF6"><title>2026-03-22: contribution level 3 of 4</title></rect>
 <rect x="288" y="82" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d106" x="288" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-16: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d106" x="288" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-23: contribution level 1 of 4</title></rect>
 <rect x="288" y="98" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d107" x="288" y="98" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-17: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d107" x="288" y="98" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-24: contribution level 1 of 4</title></rect>
 <rect x="288" y="114" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d108" x="288" y="114" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-25: contribution level 1 of 4</title></rect>
 <rect x="288" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="288" y="146" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d110" x="288" y="146" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-20: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d110" x="288" y="146" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-27: contribution level 1 of 4</title></rect>
 <rect x="288" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="304" y="66" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d112" x="304" y="66" width="11" height="11" rx="2" fill="#8B5CF6"><title>2026-03-22: contribution level 3 of 4</title></rect>
 <rect x="304" y="82" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d113" x="304" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-23: contribution level 1 of 4</title></rect>
 <rect x="304" y="98" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d114" x="304" y="98" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-24: contribution level 1 of 4</title></rect>
+<text x="304" y="55" fill="#8B949E" font-size="10">Apr</text>
 <rect x="304" y="114" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d115" x="304" y="114" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-25: contribution level 1 of 4</title></rect>
 <rect x="304" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="304" y="146" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d117" x="304" y="146" width="11" height="11" rx="2" fill="#312E81"><title>2026-03-27: contribution level 1 of 4</title></rect>
 <rect x="304" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="320" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="320" y="82" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="320" y="98" width="11" height="11" rx="2" fill="#161B22"/>
-<text x="320" y="55" fill="#8B949E" font-size="10">Apr</text>
 <rect x="320" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="320" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="320" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="320" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="336" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="336" y="82" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d127" x="336" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-04-13: contribution level 1 of 4</title></rect>
 <rect x="336" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="336" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="336" y="130" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d130" x="336" y="130" width="11" height="11" rx="2" fill="#8B5CF6"><title>2026-04-16: contribution level 3 of 4</title></rect>
 <rect x="336" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="336" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="352" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="352" y="82" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d134" x="352" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-04-13: contribution level 1 of 4</title></rect>
 <rect x="352" y="98" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d135" x="352" y="98" width="11" height="11" rx="2" fill="#312E81"><title>2026-04-21: contribution level 1 of 4</title></rect>
 <rect x="352" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="352" y="130" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d137" x="352" y="130" width="11" height="11" rx="2" fill="#8B5CF6"><title>2026-04-16: contribution level 3 of 4</title></rect>
 <rect x="352" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="352" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="368" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="368" y="82" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="368" y="98" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d142" x="368" y="98" width="11" height="11" rx="2" fill="#312E81"><title>2026-04-21: contribution level 1 of 4</title></rect>
 <rect x="368" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="368" y="130" width="11" height="11" rx="2" fill="#161B22"/>
+<text x="368" y="55" fill="#8B949E" font-size="10">May</text>
 <rect x="368" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="368" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="384" y="66" width="11" height="11" rx="2" fill="#161B22"/>
@@ -278,7 +278,6 @@
 <rect x="384" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="384" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="384" y="130" width="11" height="11" rx="2" fill="#161B22"/>
-<text x="384" y="55" fill="#8B949E" font-size="10">May</text>
 <rect x="384" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="384" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="400" y="66" width="11" height="11" rx="2" fill="#161B22"/>
@@ -303,19 +302,19 @@
 <rect x="432" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="432" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="448" y="66" width="11" height="11" rx="2" fill="#161B22"/>
+<text x="448" y="55" fill="#8B949E" font-size="10">Jun</text>
 <rect x="448" y="82" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="448" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="448" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="448" y="130" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d179" x="448" y="130" width="11" height="11" rx="2" fill="#312E81"><title>2026-06-04: contribution level 1 of 4</title></rect>
 <rect x="448" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="448" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="464" y="66" width="11" height="11" rx="2" fill="#161B22"/>
-<text x="464" y="55" fill="#8B949E" font-size="10">Jun</text>
 <rect x="464" y="82" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="464" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="464" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="464" y="130" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d186" x="464" y="130" width="11" height="11" rx="2" fill="#312E81"><title>2026-06-04: contribution level 1 of 4</title></rect>
 <rect x="464" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="464" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="480" y="66" width="11" height="11" rx="2" fill="#161B22"/>
@@ -335,6 +334,7 @@
 <rect x="512" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="512" y="82" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="512" y="98" width="11" height="11" rx="2" fill="#161B22"/>
+<text x="512" y="55" fill="#8B949E" font-size="10">Jul</text>
 <rect x="512" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="512" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="512" y="146" width="11" height="11" rx="2" fill="#161B22"/>
@@ -342,7 +342,6 @@
 <rect x="528" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="528" y="82" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="528" y="98" width="11" height="11" rx="2" fill="#161B22"/>
-<text x="528" y="55" fill="#8B949E" font-size="10">Jul</text>
 <rect x="528" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="528" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="528" y="146" width="11" height="11" rx="2" fill="#161B22"/>
@@ -367,70 +366,70 @@
 <rect x="576" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="576" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="576" y="146" width="11" height="11" rx="2" fill="#161B22"/>
+<text x="576" y="55" fill="#8B949E" font-size="10">Aug</text>
 <rect x="576" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="592" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="592" y="82" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="592" y="98" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d240" x="592" y="98" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-04: contribution level 1 of 4</title></rect>
 <rect x="592" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="592" y="130" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d242" x="592" y="130" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-06: contribution level 1 of 4</title></rect>
 <rect x="592" y="146" width="11" height="11" rx="2" fill="#161B22"/>
-<text x="592" y="55" fill="#8B949E" font-size="10">Aug</text>
 <rect x="592" y="162" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d244" x="592" y="162" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-08-08: contribution level 2 of 4</title></rect>
 <rect x="608" y="66" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d245" x="608" y="66" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-09: contribution level 1 of 4</title></rect>
 <rect x="608" y="82" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d246" x="608" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-10: contribution level 1 of 4</title></rect>
 <rect x="608" y="98" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d247" x="608" y="98" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-04: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d247" x="608" y="98" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-11: contribution level 1 of 4</title></rect>
 <rect x="608" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="608" y="130" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d249" x="608" y="130" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-06: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d249" x="608" y="130" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-13: contribution level 1 of 4</title></rect>
 <rect x="608" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="608" y="162" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d251" x="608" y="162" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-08-08: contribution level 2 of 4</title></rect>
+<rect class="day" style="animation-name:d251" x="608" y="162" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-15: contribution level 1 of 4</title></rect>
 <rect x="624" y="66" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d252" x="624" y="66" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-09: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d252" x="624" y="66" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-16: contribution level 1 of 4</title></rect>
 <rect x="624" y="82" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d253" x="624" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-10: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d253" x="624" y="82" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-08-17: contribution level 2 of 4</title></rect>
 <rect x="624" y="98" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d254" x="624" y="98" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-11: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d254" x="624" y="98" width="11" height="11" rx="2" fill="#C4B5FD"><title>2026-08-18: contribution level 4 of 4</title></rect>
 <rect x="624" y="114" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d255" x="624" y="114" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-19: contribution level 1 of 4</title></rect>
 <rect x="624" y="130" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d256" x="624" y="130" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-13: contribution level 1 of 4</title></rect>
 <rect x="624" y="146" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d257" x="624" y="146" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-08-21: contribution level 2 of 4</title></rect>
 <rect x="624" y="162" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d258" x="624" y="162" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-15: contribution level 1 of 4</title></rect>
+<rect class="day" style="animation-name:d258" x="624" y="162" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-08-22: contribution level 2 of 4</title></rect>
 <rect x="640" y="66" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d259" x="640" y="66" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-16: contribution level 1 of 4</title></rect>
 <rect x="640" y="82" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d260" x="640" y="82" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-08-17: contribution level 2 of 4</title></rect>
 <rect x="640" y="98" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d261" x="640" y="98" width="11" height="11" rx="2" fill="#C4B5FD"><title>2026-08-18: contribution level 4 of 4</title></rect>
 <rect x="640" y="114" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d262" x="640" y="114" width="11" height="11" rx="2" fill="#312E81"><title>2026-08-19: contribution level 1 of 4</title></rect>
 <rect x="640" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="640" y="146" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d264" x="640" y="146" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-08-21: contribution level 2 of 4</title></rect>
 <rect x="640" y="162" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d265" x="640" y="162" width="11" height="11" rx="2" fill="#5B21B6"><title>2026-08-22: contribution level 2 of 4</title></rect>
 <rect x="656" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="656" y="82" width="11" height="11" rx="2" fill="#161B22"/>
+<text x="656" y="55" fill="#8B949E" font-size="10">Sep</text>
 <rect x="656" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="656" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="656" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="656" y="146" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d271" x="656" y="146" width="11" height="11" rx="2" fill="#312E81"><title>2026-09-04: contribution level 1 of 4</title></rect>
 <rect x="656" y="162" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d272" x="656" y="162" width="11" height="11" rx="2" fill="#312E81"><title>2026-09-05: contribution level 1 of 4</title></rect>
 <rect x="672" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="672" y="82" width="11" height="11" rx="2" fill="#161B22"/>
-<text x="672" y="55" fill="#8B949E" font-size="10">Sep</text>
+<rect class="day" style="animation-name:d274" x="672" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-09-07: contribution level 1 of 4</title></rect>
 <rect x="672" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="672" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="672" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="672" y="146" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d278" x="672" y="146" width="11" height="11" rx="2" fill="#312E81"><title>2026-09-04: contribution level 1 of 4</title></rect>
 <rect x="672" y="162" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d279" x="672" y="162" width="11" height="11" rx="2" fill="#312E81"><title>2026-09-05: contribution level 1 of 4</title></rect>
 <rect x="688" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="688" y="82" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d281" x="688" y="82" width="11" height="11" rx="2" fill="#312E81"><title>2026-09-07: contribution level 1 of 4</title></rect>
 <rect x="688" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="688" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="688" y="130" width="11" height="11" rx="2" fill="#161B22"/>
@@ -447,17 +446,17 @@
 <rect x="720" y="82" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="720" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="720" y="114" width="11" height="11" rx="2" fill="#161B22"/>
+<text x="720" y="55" fill="#8B949E" font-size="10">Oct</text>
 <rect x="720" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="720" y="146" width="11" height="11" rx="2" fill="#161B22"/>
+<rect class="day" style="animation-name:d299" x="720" y="146" width="11" height="11" rx="2" fill="#312E81"><title>2026-10-02: contribution level 1 of 4</title></rect>
 <rect x="720" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="736" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="736" y="82" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="736" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="736" y="114" width="11" height="11" rx="2" fill="#161B22"/>
-<text x="736" y="55" fill="#8B949E" font-size="10">Oct</text>
 <rect x="736" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="736" y="146" width="11" height="11" rx="2" fill="#161B22"/>
-<rect class="day" style="animation-name:d306" x="736" y="146" width="11" height="11" rx="2" fill="#312E81"><title>2026-10-02: contribution level 1 of 4</title></rect>
 <rect x="736" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="752" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="752" y="82" width="11" height="11" rx="2" fill="#161B22"/>
@@ -480,6 +479,7 @@
 <rect x="784" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="784" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="784" y="162" width="11" height="11" rx="2" fill="#161B22"/>
+<text x="800" y="55" fill="#8B949E" font-size="10">Nov</text>
 <rect x="800" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="800" y="82" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="800" y="98" width="11" height="11" rx="2" fill="#161B22"/>
@@ -487,7 +487,6 @@
 <rect x="800" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="800" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="800" y="162" width="11" height="11" rx="2" fill="#161B22"/>
-<text x="816" y="55" fill="#8B949E" font-size="10">Nov</text>
 <rect x="816" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="816" y="82" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="816" y="98" width="11" height="11" rx="2" fill="#161B22"/>
@@ -511,19 +510,13 @@
 <rect x="848" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="864" y="66" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="864" y="82" width="11" height="11" rx="2" fill="#161B22"/>
+<text x="864" y="55" fill="#8B949E" font-size="10">Dec</text>
 <rect x="864" y="98" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="864" y="114" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="864" y="130" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="864" y="146" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="864" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <rect x="880" y="66" width="11" height="11" rx="2" fill="#161B22"/>
-<rect x="880" y="82" width="11" height="11" rx="2" fill="#161B22"/>
-<text x="880" y="55" fill="#8B949E" font-size="10">Dec</text>
-<rect x="880" y="98" width="11" height="11" rx="2" fill="#161B22"/>
-<rect x="880" y="114" width="11" height="11" rx="2" fill="#161B22"/>
-<rect x="880" y="130" width="11" height="11" rx="2" fill="#161B22"/>
-<rect x="880" y="146" width="11" height="11" rx="2" fill="#161B22"/>
-<rect x="880" y="162" width="11" height="11" rx="2" fill="#161B22"/>
 <text x="15" y="91" fill="#8B949E" font-size="9">Mon</text>
 <text x="15" y="123" fill="#8B949E" font-size="9">Wed</text>
 <text x="15" y="155" fill="#8B949E" font-size="9">Fri</text>
